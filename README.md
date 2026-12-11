@@ -19,7 +19,7 @@ A cloud-based Leave Management System designed for public institutions to automa
 | **Mobile Frontend** | Flutter & Dart 📱 |
 | **Web Backend** | C# (ASP.NET Core) 💻 |
 | **Database & Auth** | Firebase (Cloud Firestore) ☁️ |
-| **Design & Docs** | Draw.io, Figma 🎨 |
+| **Design & Docs** | Draw.io, Figma, Microsoft Word 🎨 |
 
 ## 📂 Repository Structure
 *   `📁 CSharp-Web-App/` - The ASP.NET Core backend code for the HR and Management portal.
