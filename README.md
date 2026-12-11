@@ -28,7 +28,7 @@ A cloud-based Leave Management System designed for public institutions to automa
 
 ## 📄 Full Documentation
 For a deep dive into the system architecture, use cases, and business requirements, please view the full project documentation here:
-🔗[ **You will also find prototypes of the two final user interfaces (the Flutter mobile app and the C# web portal) along with the system architecture and use case diagrams.](https://docs.google.com/document/d/1AA8UH9GPLbZap4DZY-Wcdi5NjeHn6J3GHR-fPcFERao/edit?usp=sharing)**
+🔗**Full documentation with the flutter mobile app and C# web portal, along with the system architecture and use case diagrams.  (https://docs.google.com/document/d/1AA8UH9GPLbZap4DZY-Wcdi5NjeHn6J3GHR-fPcFERao/edit?usp=sharing)**
 
 ## 🏃‍♂️ How to Run the Project
 
