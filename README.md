@@ -4,7 +4,7 @@
 *(Central University of Technology, Free State)*
 
 ## 📌 Project Overview
-A cloud-based Leave Management System designed for public institutions to automate employee leave applications, approvals, and tracking. The system replaces manual processes, ensures BCEA policy compliance, and provides real-time visibility into leave balances for employees, HODs, and HR.
+A cloud-based Leave Management System designed for public institutions to automate employee leave applications, approvals, and tracking. The system replaces manual processes, ensures BCEA policy compliance, and provides real-time visibility into leave balances for employees, HODs, and HR. Collaborated effectively within a multi-disciplinary team, demonstrating strong interpersonal skills to deliver high-quality project results
 
 ## 🚀 Key Features
 *   **🔐 Secure Authentication:** Role-based access control (RBAC) for Employees, HODs, Supervisors, and HR using Firebase.
